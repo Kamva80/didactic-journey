@@ -50,6 +50,11 @@
     .solar-box h2 { font-size: 1.7rem; font-weight: 900; color: #ffffff; margin-bottom: 10px; }
     .solar-box h2 span { color: #4ade80; }
     .solar-box p { color: #cbd5e1; max-width: 640px; margin: 0 auto 22px auto; }
+    .solar-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0 28px 0; text-align: left; }
+.solar-point { background: #0b1220; border: 1px solid #1e293b; border-radius: 12px; padding: 18px; }
+.solar-point strong { display: block; color: #ffffff; margin-bottom: 6px; }
+.solar-point span { color: #94a3b8; font-size: 0.92rem; }
+ 
 
     .contact-card { background: #111a2e; border: 1px solid #1e293b; padding: 42px 24px; border-radius: 16px; text-align: center; }
     .contact-card h2 { font-size: 1.8rem; font-weight: 900; color: #ffffff; margin-bottom: 10px; }
@@ -136,14 +141,27 @@
   </section>
 
   <!-- SOLAR -->
-  <section class="container" style="padding-top: 0;">
-    <div class="solar-box">
-      <img src="solar-install.jpg" alt="Solar panels installed on a tiled roof" style="width:100%;max-height:300px;object-fit:cover;border-radius:12px;margin-bottom:20px;">
-      <h2>Renewable <span>Solar Energy</span></h2>
-      <p>Solar installations for homes and businesses, designed around how you use power. Message us to talk through your options.</p>
-      <a href="https://wa.me/27789936738?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20solar" class="cta-button">Ask about solar</a>
+<section class="container" style="padding-top: 0;">
+  <div class="solar-box">
+    <h2>Renewable <span>Solar Energy</span></h2>
+    <p>Thinking about solar for your home or business? We start by looking at how you use power, and then we talk through what makes sense for you.</p>
+    <div class="solar-points">
+      <div class="solar-point">
+        <strong>1. We look first</strong>
+        <span>We assess your roof, your usage and your existing setup before suggesting anything.</span>
+      </div>
+      <div class="solar-point">
+        <strong>2. Clear options</strong>
+        <span>You get a straight explanation of what's possible, and what it would cost, with no pressure to buy.</span>
+      </div>
+      <div class="solar-point">
+        <strong>3. Checked and compliant</strong>
+        <span>Installations are tested before handover, and the paperwork is handled properly.</span>
+      </div>
     </div>
-  </section>
+    <a href="https://wa.me/27789936738?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20solar" class="cta-button">Ask about solar</a>
+  </div>
+</section>
 
   <!-- CONTACT -->
   <section class="container" style="padding-top: 0;">
